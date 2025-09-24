@@ -1,0 +1,54 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Env files (keep examples)
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/.env.local.example
+
+# Node
+node_modules/
+
+# Hardhat
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+.hardhat/
+
+# Foundry (optional, if you use forge at any point)
+out/
+broadcast/
+# Foundry also uses 'cache/', already covered above
+
+# Frontend (Vite / Next)
+dist/
+build/
+.vite/
+.next/
+
+# Keep ABIs you export for the frontend
+# (No ignore rule targets these by default; these are just safeguards)
+!abis/**
+!frontend/lib/abis/**
+
+# Misc bundlers / tools
+.nyc_output/

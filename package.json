@@ -1,0 +1,24 @@
+{
+  "name": "airbnb-v4-hardhat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost"
+  },
+  "devDependencies": {
+    "hardhat": "2.26.3",
+    "@nomicfoundation/hardhat-toolbox": "6.1.0",
+    "typescript": "5.4.5",
+    "ts-node": "10.9.2",
+    "@types/node": "18.19.39",
+    "dotenv": "16.4.5"
+  },
+  "dependencies": {
+    "ethers": "6.15.0",
+    "@openzeppelin/contracts": "5.0.2",
+    "v4-core": "github:Uniswap/v4-core",
+    "v4-periphery": "github:Uniswap/v4-periphery"
+  }
+}
